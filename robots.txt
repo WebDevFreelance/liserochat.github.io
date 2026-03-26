@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liserochat.fr/sitemap.xml
