@@ -6,9 +6,9 @@
 Le site appartient toujours au client (code, contenus, nom de domaine).
 - Site vitrine essentiel (une page) : 790 € — sur mesure, adapté mobile, éco-conçu, SEO technique et local, mise en ligne, nom de domaine, email professionnel.
 - Identité + site complet : 1 490 € — logo, charte graphique, QR codes, site éco-conçu, SEO, fichiers sources.
-- Maintenance & suivi : 29 €/mois, ou 50 € par intervention ponctuelle.
-- Sur devis gratuit : pages supplémentaires, logo ou charte seuls, publications réseaux sociaux, supports imprimés. Paiement en plusieurs fois possible.
-- Délai habituel : 2 à 4 semaines. Accompagnement possible pour les dossiers Kap Numérik (Région Réunion).
+- Formule tout compris (création + maintenance) : 69 €/mois + 190 € de mise en ligne, engagement 12 mois puis sans engagement — site sur mesure, hébergement et nom de domaine, mises à jour, sauvegardes, 1 modification par mois. Le site appartient au client.
+- Sur devis gratuit : maintenance d'un site payé en une fois, pages supplémentaires, logo ou charte seuls, publications réseaux sociaux, supports imprimés. Paiement en plusieurs fois possible.
+- Délai habituel : 2 à 4 semaines.
 
 ## Réalisations
 - [La Kaz JJB Mafate](https://liserochat.fr/projets/la-kaz-jjb-mafate.html) : site vitrine du projet JJB à Mafate du club de jiu-jitsu brésilien La Kaz JJB, Saint-Paul (https://webdevfreelance.github.io/la-kaz-jjb-mafate/).
