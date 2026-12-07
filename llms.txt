@@ -2,6 +2,9 @@
 
 > Lise Rochat est développeuse web freelance basée à Saint-Pierre (97410), La Réunion. Elle crée des sites vitrines éco-conçus, rapides, accessibles et durables pour les indépendants, TPE et petites structures, à La Réunion et à distance partout en France.
 
+## À propos
+Lise Rochat, 31 ans, originaire de l'Isère, a repris des études d'ingénieure en informatique à La Réunion. Elle s'est formée à l'expérience utilisateur (UX) pendant un semestre au Canada et place l'éco-conception au cœur de son travail : sites légers, rapides et faciles à comprendre pour les visiteurs.
+
 ## Services et tarifs (à partir de)
 Le site appartient toujours au client (code, contenus, nom de domaine).
 - Site vitrine essentiel (une page) : 790 € — sur mesure, adapté mobile, éco-conçu, SEO technique et local, mise en ligne, nom de domaine, email professionnel.
