@@ -1816,3 +1816,8 @@ a.project-visual .project-status {
         display: none
     }
 }
+
+.price-note a {
+    text-decoration: underline;
+    text-underline-offset: 3px
+}

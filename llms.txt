@@ -6,7 +6,7 @@
 Lise Rochat, 31 ans, originaire de l'Isère, a repris des études d'ingénieure en informatique à La Réunion. Elle s'est formée à l'expérience utilisateur (UX) pendant un semestre au Canada et place l'éco-conception au cœur de son travail : sites légers, rapides et faciles à comprendre pour les visiteurs.
 
 ## Services et tarifs (à partir de)
-Le site appartient toujours au client (code, contenus, nom de domaine).
+Le site appartient toujours au client (code, contenus, nom de domaine). Prix en euros, TVA non applicable (art. 293 B du CGI). Conditions : https://liserochat.fr/cgv.html
 - Site vitrine essentiel (une page) : 790 € — sur mesure, adapté mobile, éco-conçu, SEO technique et local, mise en ligne, nom de domaine, email professionnel.
 - Identité + site complet : 1 490 € — logo, charte graphique, QR codes, site éco-conçu, SEO, fichiers sources.
 - Formule tout compris (création + maintenance) : 69 €/mois + 190 € de mise en ligne, engagement 12 mois puis sans engagement — site sur mesure, hébergement et nom de domaine, mises à jour, sauvegardes, 1 modification par mois. Le site appartient au client.
@@ -25,3 +25,4 @@ Le site appartient toujours au client (code, contenus, nom de domaine).
 ## Pages
 - [Accueil](https://liserochat.fr/) : services, tarifs, projets, FAQ, contact.
 - [Mentions légales et CGU](https://liserochat.fr/cgu.html)
+- [Conditions générales de vente](https://liserochat.fr/cgv.html)
