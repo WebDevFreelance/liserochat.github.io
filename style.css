@@ -1720,3 +1720,93 @@ a.project-visual .project-status {
         text-align: left
     }
 }
+
+/* --- Tarifs 2027 : badge, tableau à la carte --- */
+.service-badge {
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: .36rem .62rem;
+    background: rgba(220, 239, 228, .95);
+    color: #1f5a3c;
+    align-self: flex-start
+}
+
+.price-table-wrap {
+    position: relative;
+    z-index: 2;
+    margin-top: clamp(3rem, 6vw, 4.5rem)
+}
+
+.price-table-wrap h3 {
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    letter-spacing: -.03em;
+    margin-bottom: 1.2rem
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid var(--line-strong)
+}
+
+.price-table thead th {
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    text-align: left;
+    padding: .8rem 0
+}
+
+.price-table th[scope="row"],
+.price-table td {
+    padding: 1rem 0;
+    border-top: 1px solid var(--line);
+    vertical-align: top
+}
+
+.price-table th[scope="row"] {
+    text-align: left;
+    font-weight: 600;
+    padding-right: 1.5rem
+}
+
+.price-table th[scope="row"] small {
+    display: block;
+    margin-top: .2rem;
+    font-weight: 400;
+    font-size: .88rem;
+    color: var(--ink-muted)
+}
+
+.price-table td,
+.price-table thead th:last-child {
+    text-align: right;
+    white-space: nowrap
+}
+
+.price-table td {
+    font-weight: 700;
+    font-size: 1.05rem
+}
+
+.price-note {
+    margin-top: 1rem;
+    font-size: .88rem;
+    color: var(--ink-muted)
+}
+
+.services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+@media (max-width: 960px) {
+    .services-grid {
+        grid-template-columns: 1fr
+    }
+}

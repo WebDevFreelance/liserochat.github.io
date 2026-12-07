@@ -84,21 +84,99 @@
       "itemListElement": [
         {
           "@type": "Offer",
-          "itemOffered": {"@type": "Service", "name": "Site vitrine essentiel"},
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site vitrine essentiel"
+          },
           "price": "790",
           "priceCurrency": "EUR"
         },
         {
           "@type": "Offer",
-          "itemOffered": {"@type": "Service", "name": "Identité visuelle + site vitrine complet"},
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Identité visuelle + site vitrine complet"
+          },
           "price": "1490",
           "priceCurrency": "EUR"
         },
         {
           "@type": "Offer",
-          "itemOffered": {"@type": "Service", "name": "Maintenance & suivi"},
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Formule mensuelle site vitrine (12 mois)"
+          },
+          "price": "79",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "79",
+            "priceCurrency": "EUR",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Maintenance & suivi"
+          },
           "price": "29",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "29",
+            "priceCurrency": "EUR",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création de logo"
+          },
+          "price": "450",
           "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Logo + charte graphique"
+          },
+          "price": "890",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Réseaux sociaux : 8 publications par mois"
+          },
+          "price": "290",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "290",
+            "priceCurrency": "EUR",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Réseaux sociaux : 12 publications par mois"
+          },
+          "price": "390",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "390",
+            "priceCurrency": "EUR",
+            "unitCode": "MON"
+          }
         }
       ]
     }
@@ -115,6 +193,8 @@
        "acceptedAnswer": {"@type": "Answer", "text": "Oui. Chaque site repose sur une base SEO propre : structure HTML logique, contenu lisible, performance, accessibilité et bonnes pratiques techniques."}},
       {"@type": "Question", "name": "Proposez-vous la maintenance ?",
        "acceptedAnswer": {"@type": "Answer", "text": "Oui, à partir de 29 € par mois, ou 50 € par intervention ponctuelle."}},
+      {"@type": "Question", "name": "Formule mensuelle ou paiement unique : que choisir ?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Le paiement unique revient moins cher si l'on peut avancer la somme. La formule mensuelle (79 € par mois sur 12 mois) évite l'avance de frais et inclut l'hébergement, le nom de domaine et la maintenance. Dans les deux cas, le site appartient au client."}},
       {"@type": "Question", "name": "Combien de temps prend la création d'un site ?",
        "acceptedAnswer": {"@type": "Answer", "text": "En général entre 2 et 4 semaines selon la complexité du projet et la disponibilité des contenus fournis."}},
       {"@type": "Question", "name": "Qu'est-ce que l'éco-conception web ?",
@@ -189,91 +269,108 @@
     <section id="services" class="section-services" aria-labelledby="services-title">
       <div class="container">
         <header class="section-head">
-          <p class="kicker">Services</p>
+          <p class="kicker">Services &amp; tarifs</p>
           <h2 id="services-title">
             Une présence digitale sobre, durable et pensée pour évoluer.
           </h2>
           <p>
-            Chaque projet est adapté à vos besoins réels.
-            Les tarifs affichés sont des bases de départ : un devis détaillé est ensuite proposé selon votre activité.
+            Des tarifs clairs, affichés avant de commencer. Votre site vous appartient : code, contenus et nom de domaine.
+            Un devis détaillé est ensuite proposé selon votre activité.
           </p>
         </header>
 
         <div class="services-grid">
 
-          <!-- Offre 1 -->
           <article class="service-card service-main" aria-labelledby="service-1-title">
             <div class="service-card-top">
               <div class="service-icon" aria-hidden="true"></div>
-              <p class="service-price">À partir de <span>790€</span></p>
+              <p class="service-price">À partir de <span>790 €</span></p>
             </div>
-
             <h3 id="service-1-title">Site vitrine essentiel</h3>
-
-            <p>
-              Pour les indépendants et petites structures qui veulent une présence
-              en ligne professionnelle, rapide et claire.
-            </p>
-
+            <p>Pour les indépendants et petites structures qui veulent une présence en ligne professionnelle, rapide et claire.</p>
             <ul class="service-list">
-              <li>Site vitrine sur mesure</li>
-              <li>Responsive mobile</li>
-              <li>SEO technique de base</li>
-              <li>Mise en ligne GitHub</li>
-              <li>Configuration nom de domaine</li>
+              <li>Site une page sur mesure</li>
+              <li>Adapté mobile et éco-conçu</li>
+              <li>SEO technique et local de base</li>
+              <li>Mise en ligne et nom de domaine</li>
               <li>Email professionnel</li>
+              <li>Formation à la prise en main</li>
             </ul>
           </article>
 
-          <!-- Offre 2 -->
           <article class="service-card service-main" aria-labelledby="service-2-title">
             <div class="service-card-top">
-              <div class="service-icon" aria-hidden="true"></div>
-              <p class="service-price">À partir de <span>1490€</span></p>
+              <span class="service-badge">Le plus complet</span>
+              <p class="service-price">À partir de <span>1 490 €</span></p>
             </div>
-
             <h3 id="service-2-title">Identité + site complet</h3>
-
-            <p>
-              Une offre complète pour construire une image cohérente et une présence digitale durable.
-            </p>
-
+            <p>Une offre complète pour construire une image cohérente et une présence digitale durable. Moins cher que logo, charte et site pris séparément.</p>
             <ul class="service-list">
+              <li>Création du logo</li>
               <li>Charte graphique</li>
-              <li>Création logo</li>
               <li>QR codes personnalisés</li>
               <li>Site vitrine éco-conçu</li>
-              <li>SEO technique</li>
-              <li>Livrables complets</li>
+              <li>SEO technique et local</li>
+              <li>Tous les fichiers sources livrés</li>
             </ul>
           </article>
 
-          <!-- Offre 3 -->
-          <article class="service-card service-light" aria-labelledby="service-3-title">
+          <article class="service-card service-main" aria-labelledby="service-3-title">
+            <div class="service-card-top">
+              <span class="service-badge">Sans avance</span>
+              <p class="service-price"><span>79 €/mois</span></p>
+            </div>
+            <h3 id="service-3-title">Formule mensuelle</h3>
+            <p>Votre site sans avance de frais. Au bout de 12 mois, il vous appartient : vous pouvez continuer le suivi ou partir avec tous vos fichiers.</p>
+            <ul class="service-list">
+              <li>Site vitrine essentiel</li>
+              <li>Hébergement et nom de domaine inclus</li>
+              <li>Maintenance et suivi technique</li>
+              <li>1 petite modification par mois</li>
+              <li>Support email</li>
+              <li>Engagement 12 mois, puis sans engagement</li>
+            </ul>
+            <p class="service-alt">
+              Après 12 mois : maintenance à <strong>29 €/mois</strong>, facultative
+            </p>
+          </article>
+
+          <article class="service-card service-light" aria-labelledby="service-4-title">
             <div class="service-card-top">
               <div class="service-icon" aria-hidden="true"></div>
-              <p class="service-price">À partir de <span>29€/mois</span></p>
+              <p class="service-price">À partir de <span>29 €/mois</span></p>
             </div>
-
-            <h3 id="service-3-title">Maintenance & suivi</h3>
-
-            <p>
-              Pour garder un site fiable, à jour et performant dans le temps.
-            </p>
-
+            <h3 id="service-4-title">Maintenance &amp; suivi</h3>
+            <p>Pour garder un site fiable, à jour et performant dans le temps.</p>
             <ul class="service-list">
-              <li>Mises à jour mineures</li>
-              <li>Corrections ponctuelles</li>
-              <li>Suivi technique</li>
-              <li>Vérification domaine</li>
+              <li>Mises à jour et corrections</li>
+              <li>Suivi technique et sauvegardes</li>
+              <li>Vérification du nom de domaine</li>
+              <li>Petites modifications de contenu</li>
               <li>Support email</li>
             </ul>
-
             <p class="service-alt">
-              ou <strong>50€</strong> par intervention ponctuelle
+              ou <strong>50 €</strong> par intervention ponctuelle
             </p>
           </article>
+        </div>
 
+        <div class="price-table-wrap">
+          <h3 id="tarifs-carte">Tarifs à la carte</h3>
+          <table class="price-table" aria-labelledby="tarifs-carte">
+            <thead><tr><th scope="col">Prestation</th><th scope="col">Tarif</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Création de logo<small>2 pistes, retouches, fichiers pour le web et l'impression</small></th><td>450 €</td></tr>
+                <tr><th scope="row">Logo + charte graphique<small>Logo, palette, typographies, règles d'usage, déclinaisons réseaux sociaux</small></th><td>890 €</td></tr>
+                <tr><th scope="row">Page supplémentaire<small>Au-delà de la page unique de l'offre essentielle</small></th><td>150 € / page</td></tr>
+                <tr><th scope="row">Carte de visite<small>Création graphique recto-verso, fichier prêt à imprimer</small></th><td>90 €</td></tr>
+                <tr><th scope="row">Kit réseaux sociaux<small>Modèles de publications et de stories aux couleurs de votre marque</small></th><td>190 €</td></tr>
+                <tr><th scope="row">Réseaux sociaux · Présence<small>2 publications par semaine (8 par mois) : visuels, textes et programmation, 1 à 2 réseaux</small></th><td>290 € / mois</td></tr>
+                <tr><th scope="row">Réseaux sociaux · Présence +<small>3 publications par semaine (12 par mois) + stories, 1 à 2 réseaux</small></th><td>390 € / mois</td></tr>
+                <tr><th scope="row">Intervention ponctuelle<small>Modification ou correction sans abonnement de maintenance</small></th><td>50 €</td></tr>
+            </tbody>
+          </table>
+          <p class="price-note">Réseaux sociaux : engagement de 3 mois, puis résiliable chaque mois. Le contenu publié vous appartient.</p>
         </div>
       </div>
     </section>
@@ -450,6 +547,12 @@
             <summary>Proposez-vous la maintenance ?</summary>
             <p>Oui, avec une formule légère pour les petites mises à jour et les corrections ponctuelles : à partir de 29 €/mois ou
               50 € par intervention ponctuelle.</p>
+          </details>
+          <details class=faq-item>
+            <summary>Formule mensuelle ou paiement unique : que choisir ?</summary>
+            <p>Le paiement unique revient moins cher si vous pouvez avancer la somme. La formule mensuelle (79 €/mois sur
+              12 mois) évite l'avance de frais et inclut l'hébergement, le nom de domaine et la maintenance. Dans les deux
+              cas, le site vous appartient : à la fin des 12 mois, vous gardez tous vos fichiers.</p>
           </details>
           <details class=faq-item>
             <summary>Combien de temps prend la création d'un site ?</summary>
