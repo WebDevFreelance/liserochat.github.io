@@ -1652,18 +1652,6 @@ a.project-visual .project-status {
 }
 
 @media (max-width: 960px) {
-    .hero-deco {
-        display: flex !important;
-        grid-column: 1 / -1;
-        margin-top: 3.5rem;
-        justify-content: flex-start
-    }
-
-    .hero-deco .deco-blob {
-        width: 70%;
-        height: 80%
-    }
-
     .showcase {
         width: min(100%, 520px)
     }

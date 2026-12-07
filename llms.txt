@@ -2,23 +2,13 @@
 
 > Lise Rochat est développeuse web freelance basée à Saint-Pierre (97410), La Réunion. Elle crée des sites vitrines éco-conçus, rapides, accessibles et durables pour les indépendants, TPE et petites structures, à La Réunion et à distance partout en France.
 
-## Services et tarifs
+## Services et tarifs (à partir de)
 Le site appartient toujours au client (code, contenus, nom de domaine).
-
-Création de site (paiement unique, à partir de) :
-- Site vitrine essentiel (une page) : 790 € — sur mesure, éco-conçu, SEO technique et local, mise en ligne, nom de domaine, email professionnel.
-- Identité + site complet : 1 490 € — logo, charte graphique, QR codes, site éco-conçu, fichiers sources.
-- Page supplémentaire : 150 €.
-
-Formule mensuelle : 79 €/mois pendant 12 mois, sans avance de frais — site vitrine essentiel, hébergement, nom de domaine, maintenance, 1 petite modification par mois. Après 12 mois, le site appartient au client ; maintenance facultative à 29 €/mois.
-
-Identité visuelle : logo 450 € ; logo + charte graphique 890 € ; carte de visite 90 € ; kit réseaux sociaux 190 €.
-
-Réseaux sociaux : 290 €/mois pour 2 publications par semaine ; 390 €/mois pour 3 publications par semaine + stories (engagement 3 mois).
-
-Maintenance : 29 €/mois, ou 50 € par intervention ponctuelle.
-
-Délai habituel de création : 2 à 4 semaines. Accompagnement possible pour les dossiers d'aide régionale Kap Numérik (Région Réunion).
+- Site vitrine essentiel (une page) : 790 € — sur mesure, adapté mobile, éco-conçu, SEO technique et local, mise en ligne, nom de domaine, email professionnel.
+- Identité + site complet : 1 490 € — logo, charte graphique, QR codes, site éco-conçu, SEO, fichiers sources.
+- Maintenance & suivi : 29 €/mois, ou 50 € par intervention ponctuelle.
+- Sur devis gratuit : pages supplémentaires, logo ou charte seuls, publications réseaux sociaux, supports imprimés. Paiement en plusieurs fois possible.
+- Délai habituel : 2 à 4 semaines. Accompagnement possible pour les dossiers Kap Numérik (Région Réunion).
 
 ## Réalisations
 - [La Kaz JJB Mafate](https://liserochat.fr/projets/la-kaz-jjb-mafate.html) : site vitrine du projet JJB à Mafate du club de jiu-jitsu brésilien La Kaz JJB, Saint-Paul (https://webdevfreelance.github.io/la-kaz-jjb-mafate/).
