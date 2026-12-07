@@ -1,1 +1,29 @@
-document.addEventListener('DOMContentLoaded',()=>{const toggle=document.querySelector('.nav-toggle');const nav=document.querySelector('.main-nav');const navLinks=nav?nav.querySelectorAll('a'):[];if(!toggle||!nav)return;const closeMenu=()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Ouvrir le menu de navigation');document.body.classList.remove('nav-open');};const openMenu=()=>{nav.classList.add('open');toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','Fermer le menu de navigation');document.body.classList.add('nav-open');};toggle.addEventListener('click',()=>{const isOpen=nav.classList.contains('open');if(isOpen){closeMenu();}else{openMenu();}});navLinks.forEach(link=>{link.addEventListener('click',()=>{closeMenu();});});document.addEventListener('keydown',(event)=>{if(event.key==='Escape'){closeMenu();}});window.addEventListener('resize',()=>{if(window.innerWidth>640){closeMenu();}});});
+// Menu mobile : ouvre et ferme la navigation
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (!toggle || !nav) return;
+
+  function setOpen(open) {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+  }
+
+  toggle.addEventListener('click', function () {
+    setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setOpen(false);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+})();
+
+// Année en cours dans le pied de page
+document.querySelectorAll('[data-year]').forEach(function (el) {
+  el.textContent = new Date().getFullYear();
+});
