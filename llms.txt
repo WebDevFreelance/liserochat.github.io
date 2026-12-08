@@ -14,7 +14,7 @@ Le site appartient toujours au client (code, contenus, nom de domaine). Prix en 
 - Délai habituel : 2 à 4 semaines.
 
 ## Réalisations
-- [La Kaz JJB Mafate](https://liserochat.fr/projets/la-kaz-jjb-mafate.html) : site vitrine du projet JJB à Mafate du club de jiu-jitsu brésilien La Kaz JJB, Saint-Paul (https://webdevfreelance.github.io/la-kaz-jjb-mafate/).
+- [Icon JJB Mafate](https://liserochat.fr/projets/la-kaz-jjb-mafate.html) : site vitrine du projet JJB à Mafate du club de jiu-jitsu brésilien Icon JJB (dojo La Kaz JJB), Saint-Paul (https://webdevfreelance.github.io/la-kaz-jjb-mafate/).
 - [L'Or du Kobido](https://liserochat.fr/projets/lor-du-kobido.html) : identité visuelle, site vitrine éco-conçu (https://lordukobido.fr), publications réseaux sociaux (novembre 2026 à janvier 2027) et logiciel sur mesure pour une praticienne Kobido à La Réunion.
 - [Marion Rochat, assistante administrative indépendante](https://liserochat.fr/projets/marion-rochat.html) : site vitrine éco-conçu (https://mr-independant.fr) et identité visuelle.
 
